@@ -1,0 +1,15 @@
+﻿{
+  "device_id": "rematter-poc-001",
+  "ts": 1700000001,
+  "hot_c": 182.4,
+  "cold_c": 41.8,
+  "delta_t": 140.6,
+  "teg_v": 4.92,
+  "teg_a": 0.81,
+  "teg_w": 3.98,
+  "heater_pwm": 0.62,
+  "fan_pwm": 0.85,
+  "battery_v": 3.97,
+  "status": "RUNNING",
+  "fault": null
+}

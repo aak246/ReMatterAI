@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global reset / base */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #305a5a; /* main green background */
+  color: #0b1b1a;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Page layout */
+
+.rematter-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+/* Top logo / brand area */
+
+.rematter-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.rematter-logo {
+  width: 270px;
+  height: 70px;
+  border-radius: 8px;
+  background: #ffffff; /* white banner */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* only between icon and text */
+  font-weight: 700;
+  font-size: 30px;
+  color: #305a5a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* text "ReMatter" next to icon */
+.rematter-logo-text {
+  display: inline-block;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.rematter-logo-re {
+  color: #e47d3c; /* orange Re */
+}
+
+.rematter-logo-matter {
+  color: #305a5a; /* green Matter */
+}
+
+.rematter-header-subtitle {
+  margin-top: 9px;
+  font-size: 13px;
+  color: #d5e2df;
+}
+
+/* Center auth card */
+
+.rematter-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff; /* white card */
+  border-radius: 18px;
+  padding: 32px 32px 28px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Titles and labels */
+
+.rematter-card-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  color: #11211f;
+}
+
+.rematter-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #1b3230;
+}
+
+/* Inputs */
+
+.rematter-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #c7d5d3;
+  font-size: 14px;
+  outline: none;
+  background-color: #ffffff;
+}
+
+.rematter-input::placeholder {
+  color: #9ca9a7;
+}
+
+.rematter-input:focus {
+  border-color: #305a5a;
+  box-shadow: 0 0 0 1px #305a5a22;
+}
+
+/* Primary button (orange) */
+
+.rematter-primary-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #e47d3c; /* orange */
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(228, 125, 60, 0.65);
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.rematter-primary-btn:hover {
+  background-color: #cf6d30;
+  box-shadow: 0 10px 22px rgba(228, 125, 60, 0.75);
+  transform: translateY(-1px);
+}
+
+.rematter-primary-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 14px rgba(228, 125, 60, 0.55);
+}
+
+/* Secondary link */
+
+.rematter-secondary-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #305a5a;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Small footer tagline */
+
+.rematter-footer {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #d5e2df;
+  text-align: center;
+}
+
+/* Error message */
+
+.rematter-error {
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-size: 12px;
+  color: #b91c1c;
+  text-align: center;
+}
